@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- İnternet icazəsi YOXDUR -->
+    <!-- Yalnız yerli şəbəkə: kompüterdəki Lite Music-i idarə etmək üçün (internetə heç nə göndərilmir) -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
     <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
@@ -15,6 +16,7 @@
         android:icon="@drawable/ic_launcher"
         android:label="@string/app_name"
         android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
         android:theme="@style/MusicTheme">
 
         <activity
@@ -39,6 +41,14 @@
                 <data android:scheme="file" android:mimeType="audio/*" />
             </intent-filter>
         </activity>
+
+        <!-- Kompüteri idarə: enli ekran -->
+        <activity
+            android:name=".RemoteActivity"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize"
+            android:exported="false"
+            android:screenOrientation="sensorLandscape"
+            android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
 
         <service
             android:name=".MusicService"

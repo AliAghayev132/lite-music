@@ -139,6 +139,10 @@ public class MainActivity extends Activity implements Library.Listener, MusicSer
         pEq = findViewById(R.id.p_eq);
         pEq.setText(L.t("EKVALAYZER"));
         ((EditText) findViewById(R.id.search)).setHint(L.t("Mahnı, ifaçı, albom axtar…"));
+        View pcBtn = findViewById(R.id.btn_pc);
+        pcBtn.setBackground(Ui.pressable(0, Ui.SURFACE3));
+        pcBtn.setContentDescription(L.t("Kompüterlə idarə"));
+        pcBtn.setOnClickListener(v -> startActivity(new Intent(this, RemoteActivity.class)));
         TextView langBtn = findViewById(R.id.btn_lang);
         langBtn.setText(L.lang().toUpperCase(Locale.ROOT));
         langBtn.setBackground(Ui.pressable(0, Ui.SURFACE3));

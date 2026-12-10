@@ -100,6 +100,39 @@ final class L {
         p("Növbəti", "Next", "Далее");
         p("Oynatma", "Playback", "Воспроизведение");
         p("Dil", "Language", "Язык");
+        // ---- kompüterlə idarə
+        p("Kompüterlə idarə", "Control your PC", "Управление ПК");
+        p("Kompüter", "Computer", "Компьютер");
+        p("Qoşulur…", "Connecting…", "Подключение…");
+        p("Qoşulmayıb", "Not connected", "Не подключено");
+        p("Yenidən qoşulmaq lazımdır", "Please pair again", "Нужно подключиться заново");
+        p("Bağlantı yoxdur — kompüterdə Lite Music açıqdır?", "No connection — is Lite Music open on the PC?", "Нет связи — Lite Music открыт на ПК?");
+        p("Hazırlanır…", "Preparing…", "Подготовка…");
+        p("Oxunur", "Playing", "Играет");
+        p("CANLI", "LIVE", "ЭФИР");
+        p("Mahnı seçilməyib", "Nothing playing", "Ничего не играет");
+        p("Kompüterə çatmadı", "Couldn't reach the PC", "ПК недоступен");
+        p("Başqa kompüter seç", "Choose another PC", "Выбрать другой ПК");
+        p("Ayır", "Disconnect", "Отключить");
+        p("Kompüterdə Lite Music → Ayarlar → Telefondan idarə → Açıq. Telefon və kompüter eyni Wi-Fi-da olmalıdır.",
+          "On the PC: Lite Music → Settings → Phone remote → On. The phone and PC must be on the same Wi-Fi.",
+          "На ПК: Lite Music → Настройки → Управление с телефона → Вкл. Телефон и ПК должны быть в одной Wi-Fi сети.");
+        p("Axtarılır…", "Searching…", "Поиск…");
+        p("Kompüterə qoşul", "Connect to a PC", "Подключиться к ПК");
+        p("IP ilə", "By IP", "По IP");
+        p("Yenidən axtar", "Search again", "Искать снова");
+        p("Kompüter tapılmadı. IP ilə qoşulmağı yoxla.", "No PC found. Try connecting by IP.", "ПК не найден. Попробуйте по IP.");
+        p("Tapıldı:", "Found:", "Найдено:");
+        p("Kompüterin IP ünvanı", "PC's IP address", "IP-адрес ПК");
+        p("Davam", "Continue", "Далее");
+        p("6 rəqəmli kod", "6-digit code", "6-значный код");
+        p("Kodu kompüterdə Ayarlar → Telefondan idarə bölməsində görəcəksən.",
+          "You'll find the code on the PC in Settings → Phone remote.",
+          "Код — на ПК в Настройки → Управление с телефона.");
+        p("Qoşul", "Connect", "Подключить");
+        p("Qoşuldu", "Connected", "Подключено");
+        p("Kod səhvdir", "Wrong code", "Неверный код");
+        p("Çox cəhd — bir dəqiqə gözlə", "Too many tries — wait a minute", "Слишком много попыток — подождите минуту");
     }
 
     static String systemDefault() {

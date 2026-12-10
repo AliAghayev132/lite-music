@@ -1,6 +1,6 @@
 # Lite Music
 
-A light, offline, ad-free MP3 player. Pure Android Java — no libraries, no ads, no trackers, **no internet permission**.
+A light, offline, ad-free MP3 player. Pure Android Java — no libraries, no ads, no trackers. Network access is used **only on your local Wi-Fi**, to remote-control Lite Music on your computer — nothing is sent to the internet.
 
 ## Features
 - Songs, albums, artists, folders, favorites, playlists, queue
@@ -23,5 +23,5 @@ Lite Music collects no data. See [PRIVACY.md](PRIVACY.md) or the
 [online privacy policy](https://aliaghayev132.github.io/lite-music/).
 
 ---
-**AZ:** Lite Music — reklamsız, internetsiz, yüngül Android tətbiqi. Heç bir məlumat toplamır.
-**RU:** Lite Music — лёгкое приложение для Android без рекламы и без доступа к интернету. Не собирает данные.
+**AZ:** Lite Music — reklamsız, yüngül Android tətbiqi. Şəbəkədən yalnız eyni Wi-Fi-dakı kompüteri idarə etmək üçün istifadə edir. Heç bir məlumat toplamır.
+**RU:** Lite Music — лёгкое приложение для Android без рекламы. Сеть используется только для управления ПК в той же Wi-Fi сети. Не собирает данные.
